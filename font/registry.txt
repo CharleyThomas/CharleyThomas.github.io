@@ -2,14 +2,38 @@
 
   --GSC--
   variable: GoogleSansCode-VariableFont_MONO,wght.ttf
-  italic-vairiable: GoogleSansCode-Italic-VariableFont_MONO,wght.ttf
+  italic-variable: GoogleSansCode-Italic-VariableFont_MONO,wght.ttf
   --GSC--
 
-  --Inter--
-  variable: XXX
-  regular: Inter.ttf
-  italic: Inter-Italic.ttf
-  bold: Inter-Bold.ttf
-  --Inter--
-
 ---registry.txt---
+
+---layout-example---
+
+  --Title--
+  variable: Font.ttf (ensure it is in CharleyThomas.github.io/font/)
+  italic-variable: (if there is no italic variable file, enter 'XXX')
+  --Title--
+
+  --Title (if no variable font is available)--
+
+    -Weight-
+    extra-light: Font.ttf
+    light: Font.ttf
+    regular: Font.ttf
+    medium: Font.ttf
+    bold: Font.ttf
+    extra-bold: Font.ttf
+    -Weight-
+
+    -Italic-
+    italic-extra-light: Font.ttf
+    italic-light: Font.ttf
+    italic-regular: Font.ttf
+    italic-medium: Font.ttf
+    italic-bold: Font.ttf
+    italic-extra-bold: Font.ttf
+    -Italic-
+
+  --Title (if no variable font is available)--
+
+---layout-example---

@@ -1,1 +1,15 @@
+---registry.txt---
 
+  --GSC--
+  variable: GoogleSansCode-VariableFont_MONO,wght.ttf
+  italic-vairiable: GoogleSansCode-Italic-VariableFont_MONO,wght.ttf
+  --GSC--
+
+  --Inter--
+  variable: XXX
+  regular: Inter.ttf
+  italic: Inter-Italic.ttf
+  bold: Inter-Bold.ttf
+  --Inter--
+
+---registry.txt---

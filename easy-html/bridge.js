@@ -447,8 +447,8 @@ function applyGeneralLayout(layout, registeredFonts) {
         * { box-sizing: border-box; }
         body {
             margin: 0;
-            background-color: var(--secondary-colour);
-            color: var(--primary-colour);
+            background-color: var(--primary-colour);
+            color: var(--secondary-colour);
             overflow-x: hidden;
         }
         #easy-navbar {

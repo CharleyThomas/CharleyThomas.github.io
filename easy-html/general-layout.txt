@@ -34,7 +34,7 @@
     'Home' - /index.html
     'Projects' - /projects.html
     'AI usage' - /AI-usage.html
-  include-version-number: yes ('yes', 'no', adds a version number (vXX.XX) which updates every time a change is made to the repository)
+  include-version-number: yes ('yes', 'no', adds a version number which updates every time a change is made to the repository)
   version-number-font: GSC regular (if no version number, leave blank)
   --Menu--
 

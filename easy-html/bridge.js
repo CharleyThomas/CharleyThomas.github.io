@@ -505,6 +505,7 @@ function applyGeneralLayout(layout, registeredFonts) {
             left: 0;
             width: 100%;
             height: 2.5px;
+            border-radius: 999px;
             background-color: var(--primary-colour);
             ${hamTrans ? 'transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease;' : ''}
         }

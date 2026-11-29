@@ -1,1 +1,44 @@
+---general-layout.txt---
 
+  --Colour--
+  primary-colour: FFFFFF 100%
+  secondary-colour: 000000 100%
+  tertiary-colour: ab7f9k 100%
+  --Colour--
+
+  --Nav-Bar-Style--
+  height: 100px
+  colour: 000000 50%
+  blur: 50%
+  style: regular ('regular', 'semi-detatched', 'floating')
+  radius: 0% ('0%' = square, '100%' = round)
+  --Nav-Bar-Style--
+
+  --Nav-Bar-Features--
+  logo: /assets/general/logo.png
+  logo-location: centre ('left', 'centre', 'right')
+  logo-link: 'https://CharleyThomas.github.io/index.html'
+  quick-link: yes ('yes', 'no')
+  quick-link-location: right ('left', 'right')
+  quick-link-address: 'https://github.com/CharleyThomas' (if no quick link, leave blank)
+  quick-link-icon: /assets/general/githubQL.png (ensure quick link has same height and width, if no quick link, leave blank)
+  hamburger: left ('left', 'right')
+  hamburger-transition: yes ('yes', 'no')
+  menu-style: drop-down ('drop-down','side-bar','fill-screen')
+  menu-transition: fall ('fall', 'rise', 'left', 'right')
+  --Nav-Bar-Features--
+
+  --Menu--
+  font: GSC regular
+  options:
+    'Home' - /index.html
+    'Projects' - /projects.html
+    'AI usage' - /AI-usage.html
+  include-version-number: yes ('yes', 'no', adds a version number (vXX.XX) which updates every time a change is made to the repository)
+  version-number-font: GSC regular (if no version number, leave blank)
+  --Menu--
+
+  --Favicon--
+  location: /assets/general/favicon.png (ensure the height is the same as the width)
+  --Favicon--
+---general-layout.txt---

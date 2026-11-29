@@ -3,7 +3,7 @@
   --Colour--
   primary-colour: FFFFFF 100%
   secondary-colour: 000000 100%
-  tertiary-colour: ab7f9k 100%
+  tertiary-colour: ab7f9c 100%
   --Colour--
 
   --Nav-Bar-Style--

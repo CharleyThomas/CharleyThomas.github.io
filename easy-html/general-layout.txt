@@ -1,14 +1,12 @@
 ---general-layout.txt---
 
   --Colour--
-  primary-colour: FFFFFF 100%
-  secondary-colour: 000000 100%
-  tertiary-colour: ab7f9c 100%
+  default-page-colour: FFFFFF 100%
+  colour: 000000 50%
   --Colour--
 
   --Nav-Bar-Style--
   height: 100px
-  colour: 000000 50%
   blur: 50%
   style: regular ('regular', 'semi-detatched', 'floating')
   radius: 0% ('0%' = square, '100%' = round)

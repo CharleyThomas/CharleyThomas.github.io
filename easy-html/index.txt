@@ -1,1 +1,31 @@
+---index.txt---
 
+  --setup--
+  default-colour: general (if custom default colour needed replace with file standard hex)
+  navbar-colour: general (if custom default colour needed replace with file standard hex)
+  show-navbar: yes ('yes', 'no')
+  hide-navbar-when-scroll: yes ('yes', 'no')
+  show-page-specific-version: yes ('yes', 'no')
+  --setup--
+
+  --section-1--
+
+    -colour-and-position-
+    colour: default (if custom default colour needed replace with file standard hex)
+    position: full-length ('left', 'full-length', 'right')
+    height: 500px (how long the section will be)
+    -colour-and-position-
+
+    -content-
+    [] (if custom html block is needed, place between these square brackets and leave the next lines empty, if not, leave square brackets empty)
+    title: (leave following lines blank if there is no title)
+      text:
+      colour:
+      font:
+      font-height:
+      position: ('left', 'center/centre', 'right')
+      px-from-top-of-section:
+
+  --section-1--
+
+---index.txt---

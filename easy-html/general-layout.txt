@@ -9,7 +9,7 @@
   height: 100px
   blur: 50%
   style: regular ('regular', 'semi-detatched', 'floating')
-  radius: 0% ('0%' = square, '100%' = round)
+  radius: 50% ('0%' = square, '100%' = round)
   --Nav-Bar-Style--
 
   --Nav-Bar-Features--

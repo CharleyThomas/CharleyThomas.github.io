@@ -36,7 +36,8 @@
   version-number-font: GSC regular (if no version number, leave blank)
   --Menu--
 
-  --Favicon--
-  location: /assets/general/favicon.png (ensure the height is the same as the width)
-  --Favicon--
+  --Extra--
+  website-title: Charley Thomas     
+  favicon-location: /assets/general/favicon.png (ensure the height is the same as the width)
+  --Extra--
 ---general-layout.txt---
